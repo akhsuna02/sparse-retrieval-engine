@@ -191,8 +191,6 @@ docker run --rm sparse-retrieval-engine
 - Lavrenko and Croft, *Relevance-Based Language Models* (2001); Abdul-Jaleel et al., UMass TREC 2004 work (RM3).
 - Metzler and Croft, *A Markov Random Field Model for Term Dependencies* (2005).
 
-**AI disclosure:** The original report declares use of Claude Code for implementation, experiment scripts and report preparation. ChatGPT assisted with repository packaging and this README.
-
 **Publication:** This project originated as an individual course assignment. Keep it private unless the instructor permits public sharing of the implementation and tuned parameters. No new license is asserted for the course scaffold.
 
 **Upload status:** Source files are pending import from the prepared project archive. The setup instructions above apply after that import.
